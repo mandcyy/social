@@ -1,0 +1,12 @@
+# Di terminal project Anda
+git init
+git add .
+git commit -m "Initial commit: Threads Clone"
+
+# Buat repository baru di GitHub (manual via website)
+# Nama repositori: threads-clone
+
+# Push ke GitHub
+git remote add origin https://github.com/mandcyy/threads-clone.git
+git branch -M main
+git push -u origin main
